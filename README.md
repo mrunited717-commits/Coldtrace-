@@ -1,0 +1,2 @@
+# ColdTrace
+Static website. Open index.html in a browser to preview. Extract the ZIP and upload index.html and sample.svg to the root of a GitHub repository. Import the repository into Vercel with framework preset Other and no build command. Before publishing, replace the placeholder brand and contact details, make the contact links functional, and confirm the draft terms. The sample is fictional and explicitly labeled as such.
